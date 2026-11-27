@@ -3,7 +3,10 @@
 
 -I'm a Software Engenier from [Cali, Colombia], am 22 years old and actually i'm focus on frontend software development. I like to learn new technologies and build profesional tecnological solutions.
 ## 🛠 Skills
- Vue.js, Nuxt.js, Typescript, Java Script, Tailwind Css.
+ - Vue.js, Nuxt.js 
+ - Typescript
+ - Java Script 
+ - Tailwind Css
 
  - Ingles level: B1+
  
